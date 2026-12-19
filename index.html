@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex, nofollow">
+<title>Dylan Howell | Guitar Repair, Guitarist &amp; Live Band for Hire — Newport Beach, CA</title>
+<meta name="description" content="Expert guitar repair and setup in Newport Beach from Dylan Howell — 8 years at the Fender Custom Shop. Also available: solo guitar, MoonShine (rockabilly), and Among Friends (pop punk) for weddings and events."/>
+<meta name="keywords" content="guitarist Newport Beach, guitar repair Orange County, wedding band Orange County, rockabilly band for hire, guitar setup Orange County, luthier Newport Beach, MoonShine band, Among Friends band, solo guitarist events, Fender Custom Shop"/>
+<meta property="og:title" content="Dylan Howell | Guitar Repair, Guitarist &amp; Live Band — Newport Beach, CA"/>
+<meta property="og:description" content="Expert guitar repair and setup, plus solo guitar and live bands for weddings and events. Based in Newport Beach, CA."/>
+<meta property="og:image" content="https://i.postimg.cc/7ZY5hxfX/498299405-10228976244812166-4479435823157603141-n.jpg"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#0B0B0D;
+  --navy:#0e0e12;
+  --gold:#B08D57;
+  --gold-light:#c9a97a;
+  --gold-dim:rgba(176,141,87,.15);
+  --cream:#E6E1D8;
+  --cream-dim:rgba(230,225,216,.65);
+  --muted:#68788a;
+  --border:rgba(176,141,87,.1);
+  --border-mid:rgba(176,141,87,.18);
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer}
+/* All direct sections sit above ambient art */
+nav,#hero,#pain,#cred,#services,#contact,footer{position:relative;z-index:1}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(11,11,13,.96);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  padding:0 3rem;
+  display:flex;align-items:center;justify-content:space-between;
+  height:64px;
+}
+.nav-logo{
+  font-family:'Inter',sans-serif;
+  font-size:.7rem;font-weight:600;
+  letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold);
+}
+.nav-book{
+  font-size:.65rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(176,141,87,.35);
+  padding:.55rem 1.4rem;transition:all .2s;cursor:pointer;background:none;
+}
+.nav-book:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}
+
+/* ── CANVAS BACKGROUND ── */
+#bgCanvas{
+  position:fixed;inset:0;z-index:0;
+  pointer-events:none;display:block;
+  width:100%;height:100%;
+}
+
+/* ── HERO ── */
+#hero{
+  position:relative;min-height:100vh;
+  display:flex;align-items:flex-end;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:0;
+  background:#0B0B0D;
+}
+.hero-bg-img{
+  position:absolute;inset:-18%;z-index:1;
+  background:url('dylan-howell.jpg') center/cover no-repeat;
+  opacity:.62;
+  filter:grayscale(20%) contrast(1.1);
+  will-change:transform;
+  transform-origin:center center;
+}
+.hero-overlay{
+  position:absolute;inset:0;z-index:2;
+  background:
+    linear-gradient(to left, rgba(11,11,13,.82) 0%, rgba(11,11,13,.82) 35%, transparent 65%),
+    linear-gradient(to top,rgba(11,11,13,1) 0%,rgba(11,11,13,.6) 40%,rgba(11,11,13,.1) 100%);
+}
+/* SVG guitar silhouette watermark */
+.hero-guitar-art{
+  position:absolute;right:6%;top:50%;transform:translateY(-50%);
+  z-index:2;opacity:.055;pointer-events:none;
+  width:min(420px,40vw);
+}
+.hero-inner{
+  position:relative;z-index:3;
+  width:100%;max-width:1200px;margin:0 auto;
+  padding:0 4rem 8rem;
+  text-align:right;
+}
+.hero-tagline{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.4rem,3vw,2.1rem);
+  font-style:italic;
+  color:var(--cream-dim);
+  line-height:1.35;
+  margin-bottom:2rem;
+  font-weight:400;
+}
+.hero-name-block{
+  font-family:'Inter',sans-serif;
+  font-size:clamp(4.5rem,12vw,9.5rem);
+  font-weight:700;
+  line-height:.92;
+  letter-spacing:-2px;
+  color:#fff;
+  margin-bottom:3.5rem;
+  text-transform:uppercase;
+}
+.hero-name-block span{display:block}
+.hero-ctas{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.cta-primary{
+  font-size:.7rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+  color:var(--black);background:var(--gold);
+  padding:.85rem 2.25rem;border:none;cursor:pointer;
+  transition:background .2s;display:inline-block;
+}
+.cta-primary:hover{background:var(--gold-light)}
+.cta-ghost{
+  font-size:.7rem;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--cream-dim);border-bottom:1px solid rgba(230,225,216,.25);
+  padding-bottom:1px;transition:color .2s,border-color .2s;cursor:pointer;
+}
+.cta-ghost:hover{color:var(--cream);border-color:var(--cream)}
+
+/* ── SCROLL VIDEO ── */
+
+/* ── SECTION BASE ── */
+.section{padding:7rem 4rem;max-width:1200px;margin:0 auto}
+.full-bleed{padding:7rem 0}
+.full-bleed .section{padding-top:0;padding-bottom:0}
+hr.rule{border:none;border-top:1px solid var(--border);margin:0}
+.eyebrow{
+  font-size:.58rem;font-weight:600;letter-spacing:5px;text-transform:uppercase;
+  color:rgba(176,141,87,.5);margin-bottom:1.25rem;
+}
+
+/* ── SCROLL ZOOM PHOTO SECTIONS ── */
+.scroll-zoom-section{
+  position:relative;
+  /* tall enough that the scroll travel is generous */
+  height:100vh;
+  overflow:hidden;
+}
+.sticky-scroll-outer{position:relative;height:400vh}
+/* Info sections: short hold. Change 50vh to hold longer or shorter */
+.sticky-scroll-outer.short-stick{height:auto}
+.short-stick::after{content:'';display:block;height:50vh}
+#hero-outer{height:200vh}
+#solo-outer{height:340vh}
+.short-stick>section{min-height:100vh;display:flex;align-items:center}
+.short-stick>section>div{width:100%}
+#pain,#cred,#services,#contact{padding:5rem 0 3rem}
+.repair-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.af-particles{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+
+.scroll-zoom-img{
+  position:absolute;
+  /* generous padding so aggressive scale never exposes background */
+  inset:-18%;
+  background-size:cover;background-position:center;
+  will-change:transform,opacity;
+  /* no CSS transition — JS drives every frame */
+  transition:none;
+}
+/* second image sits on top, starts invisible */
+.scroll-zoom-img-2{
+  z-index:1;
+  opacity:0;
+}
+.scroll-zoom-overlay{
+  position:absolute;inset:0;z-index:2;
+  background:linear-gradient(
+    to bottom,
+    rgba(11,11,13,.45) 0%,
+    rgba(11,11,13,.05) 25%,
+    rgba(11,11,13,.15) 50%,
+    rgba(11,11,13,.75) 75%,
+    rgba(11,11,13,.97) 100%
+  );
+}
+/* ── SCROLL SECTION CONTENT OVERLAY ── */
+.szc{
+  position:absolute;bottom:0;left:0;right:0;z-index:3;
+  padding:0 4rem 4rem;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:3rem;
+  align-items:end;
+}
+.szc-tag{
+  font-size:.58rem;font-weight:600;letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold);opacity:.8;margin-bottom:1rem;display:block;
+}
+.szc-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.2rem,5vw,4rem);
+  color:#fff;font-style:italic;
+  line-height:1.05;margin-bottom:1.25rem;
+}
+.szc-rule{width:32px;height:1px;background:var(--gold);opacity:.45;margin-bottom:1.25rem}
+.szc-desc{
+  font-size:.9rem;color:rgba(230,225,216,.72);
+  max-width:480px;line-height:1.85;font-weight:300;
+  margin-bottom:2rem;
+}
+.szc-cta{
+  font-size:.65rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+  color:var(--gold);border-bottom:1px solid rgba(176,141,87,.35);
+  padding-bottom:3px;transition:color .2s,border-color .2s;
+}
+.szc-cta:hover{color:var(--cream);border-color:var(--cream)}
+.szc-right{
+  display:flex;flex-direction:column;gap:1.5rem;
+  padding-bottom:.25rem;
+}
+.szc-detail{
+  display:flex;flex-direction:column;gap:.3rem;
+  border-left:1px solid rgba(176,141,87,.2);
+  padding-left:1.25rem;
+}
+.szc-detail-label{
+  font-size:.52rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+  color:rgba(176,141,87,.45);
+}
+.szc-detail-val{
+  font-size:.82rem;color:rgba(230,225,216,.6);font-weight:300;line-height:1.6;
+}
+@media(max-width:700px){
+  .szc{grid-template-columns:1fr;padding:0 1.5rem 3rem}
+  .szc-right{display:none}
+}
+
+/* ── BIO ── */
+#pain{background:var(--navy)}
+.pain-inner{max-width:1200px;margin:0 auto;padding:0 4rem}
+.bio-grid{
+  display:grid;grid-template-columns:1fr 1.7fr;
+  gap:3rem;align-items:start;margin-top:1.5rem;
+}
+.bio-pull{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.5rem,2.5vw,2.1rem);
+  font-style:italic;color:var(--cream);
+  line-height:1.4;margin-bottom:2rem;
+}
+.bio-pull em{color:var(--gold)}
+.bio-tags{
+  display:flex;flex-direction:column;gap:.8rem;
+  padding-top:2rem;border-top:1px solid var(--border);
+}
+.bio-tag{
+  font-size:.75rem;color:var(--muted);font-weight:300;
+  padding-left:1.1rem;position:relative;line-height:1.5;
+}
+.bio-tag::before{content:'—';position:absolute;left:0;color:rgba(176,141,87,.25)}
+.bio-tag strong{color:var(--cream-dark, #cec8be);font-weight:500}
+.bio-body{display:flex;flex-direction:column;gap:1.5rem}
+.bio-body p{
+  font-size:.82rem;color:rgba(206,200,190,.68);
+  font-weight:300;line-height:1.7;
+}
+.bio-body p strong{color:var(--cream);font-weight:500}
+.bio-body p em{color:var(--gold);font-style:italic}
+@media(max-width:700px){
+  .bio-grid{grid-template-columns:1fr;gap:2.5rem}
+}
+
+/* ── CREDIBILITY ── */
+.cred-inner{max-width:1200px;margin:0 auto;padding:0 4rem}
+.cred-hl{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.6rem,3.5vw,2.8rem);
+  font-weight:700;font-style:italic;
+  color:var(--cream);line-height:1.2;
+  margin-bottom:4rem;max-width:700px;
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--border);border-left:1px solid var(--border);
+}
+.stat-cell{
+  padding:3rem 2.5rem;
+  border-right:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.stat-big{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.5rem,5vw,4rem);
+  color:var(--gold);font-style:italic;
+  line-height:1;display:block;margin-bottom:.75rem;
+}
+.stat-label{font-size:.82rem;color:var(--cream);font-weight:500;margin-bottom:.3rem}
+.stat-sub{font-size:.75rem;color:var(--muted);font-weight:300;line-height:1.7}
+
+
+/* ── SERVICES ── */
+.svc-inner{max-width:1200px;margin:0 auto;padding:0 4rem}
+.svc-header-row{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:4rem;gap:2rem;flex-wrap:wrap}
+.svc-hl{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.6rem,3vw,2.5rem);
+  font-style:italic;color:var(--cream);line-height:1.2;
+}
+.svc-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border-top:1px solid var(--border);border-left:1px solid var(--border);
+}
+.svc-item{
+  padding:3rem 2.5rem;
+  border-right:1px solid var(--border);border-bottom:1px solid var(--border);
+  transition:background .25s;
+}
+.svc-item:hover{background:rgba(176,141,87,.025)}
+.svc-num{
+  display:block;font-size:.55rem;font-weight:600;letter-spacing:3px;
+  color:rgba(176,141,87,.25);margin-bottom:1.5rem;
+}
+.svc-title{
+  font-family:'Playfair Display',serif;
+  font-size:1.15rem;color:var(--gold);margin-bottom:.75rem;
+}
+.svc-desc{font-size:.85rem;color:var(--muted);line-height:1.9;font-weight:300}
+
+
+
+
+/* ── CTA / CONTACT ── */
+.contact-inner{max-width:1200px;margin:0 auto;padding:0 4rem}
+.contact-hl{
+  font-family:'Inter',sans-serif;
+  font-size:clamp(1.6rem,3.5vw,3rem);
+  font-weight:700;text-transform:uppercase;letter-spacing:-1px;
+  color:var(--cream);line-height:1;margin-bottom:.5rem;
+}
+.contact-hl em{color:var(--gold);font-style:normal}
+.contact-sub{
+  font-size:.72rem;letter-spacing:3px;text-transform:uppercase;
+  color:rgba(176,141,87,.5);font-weight:600;margin-bottom:1.5rem;
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:.9rem}
+.info-label{
+  font-size:.55rem;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;
+  color:rgba(176,141,87,.4);margin-bottom:.5rem;
+}
+.info-val{font-size:.9rem;color:rgba(230,225,216,.6);font-weight:300;line-height:1.8}
+.info-val a{color:var(--cream-dim);border-bottom:1px solid rgba(176,141,87,.2);padding-bottom:1px;transition:all .2s}
+.info-val a:hover{color:var(--gold);border-color:var(--gold)}
+.avail-list{display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem}
+.avail-item{font-size:.84rem;color:var(--muted);font-weight:300;padding-left:1.25rem;position:relative;line-height:1.5}
+.avail-item::before{content:'—';position:absolute;left:0;color:rgba(176,141,87,.25)}
+.contact-rate{
+  border:1px solid var(--border);padding:1.25rem 1.5rem;
+  font-size:.7rem;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(176,141,87,.5);font-weight:600;line-height:1.8;
+  margin-top:1rem;
+}
+.form-col{display:flex;flex-direction:column;gap:1.25rem}
+.form-group{display:flex;flex-direction:column;gap:.5rem}
+label{font-size:.55rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+input,textarea,select{
+  background:rgba(255,255,255,.02);
+  border:1px solid var(--border);
+  border-radius:0;
+  padding:.85rem 1rem;
+  color:var(--cream);
+  font-family:'Inter',sans-serif;font-size:.88rem;
+  transition:border-color .2s,background .2s;width:100%;font-weight:300;
+}
+input::placeholder,textarea::placeholder{color:rgba(230,225,216,.15)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:rgba(176,141,87,.4);background:rgba(176,141,87,.025)}
+select option{background:#111115}
+textarea{resize:vertical;min-height:130px}
+.submit-btn{
+  background:var(--gold);color:var(--black);border:none;
+  padding:.9rem 2.5rem;
+  font-family:'Inter',sans-serif;font-weight:600;font-size:.7rem;
+  letter-spacing:2.5px;text-transform:uppercase;cursor:pointer;
+  transition:background .2s;align-self:flex-start;margin-top:.25rem;
+}
+.submit-btn:hover{background:var(--gold-light)}
+.success-msg{
+  display:none;border:1px solid rgba(176,141,87,.2);
+  padding:1rem 1.25rem;color:var(--gold);
+  font-size:.8rem;margin-top:.5rem;letter-spacing:.5px;
+}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border);padding:2.5rem 4rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:0 auto;flex-wrap:wrap;gap:1rem}
+.footer-name{font-family:'Inter',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:rgba(230,225,216,.2)}
+.footer-links{display:flex;gap:2.5rem}
+.footer-link{font-size:.58rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.footer-link:hover{color:var(--gold)}
+.footer-copy{font-size:.58rem;color:rgba(230,225,216,.15);letter-spacing:.5px}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .stats-grid,.test-grid,.svc-grid,.proc-steps{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr;gap:3.5rem}
+}
+@media(max-width:600px){
+  nav{padding:0 1.5rem}
+  .section,.pain-inner,.cred-inner,.test-inner,.svc-inner,.proc-inner,.bp-inner,.faq-inner,.contact-inner{padding-left:1.5rem;padding-right:1.5rem}
+  footer{padding:2rem 1.5rem}
+  .hero-inner{padding:0 1.5rem 6rem}
+  .stats-grid,.test-grid,.svc-grid,.proc-steps{grid-template-columns:1fr}
+  .hero-name-block{letter-spacing:-1px}
+  .pain-hl{font-size:1.6rem}
+}
+/* Smaller laptops: keep the big name on screen */
+@media(max-width:1320px){
+  .hero-name-block span:first-child{right:3rem!important}
+  .hero-name-block span:last-child{left:3rem!important}
+}
+/* Laptop-height windows: tighten About and Contact so each fits on one screen */
+@media(min-width:901px) and (max-height:820px){
+  #pain,#contact{padding:6rem 0 2rem}
+  #pain .eyebrow{margin-bottom:.75rem}
+  .bio-grid{margin-top:.75rem}
+  .bio-pull{margin-bottom:1.25rem}
+  .bio-tags{padding-top:1.25rem;gap:.6rem}
+  .bio-body{gap:.8rem}
+  .bio-body p{font-size:.8rem;line-height:1.55}
+  .contact-hl{font-size:clamp(1.6rem,2.8vw,2.3rem)}
+  .contact-sub{margin-bottom:1.1rem}
+  .contact-info{gap:.7rem}
+  .info-label{margin-bottom:.25rem}
+  .info-val{line-height:1.5}
+  .avail-list{gap:.3rem;margin-top:.25rem}
+  .contact-rate{display:none} /* same details are in the line under the headline */
+  .form-col{gap:.7rem}
+  .form-group{gap:.35rem}
+  .form-group input,.form-group textarea{padding:.6rem .9rem}
+  .form-group textarea{min-height:84px;height:84px}
+  .submit-btn{padding:.8rem 2.25rem;margin-top:0}
+}
+/* Phones and narrow windows: info sections scroll normally */
+@media(max-width:900px){
+  .short-stick::after{display:none}
+  .short-stick>section{position:relative!important;top:auto!important;min-height:0;padding:5rem 0}
+}
+@media(max-width:600px){
+  .svc-grid{grid-template-columns:1fr!important}
+  .hero-name-block{font-size:19vw}
+  .hero-name-block span:first-child,.hero-name-block span:last-child{left:0!important;right:0!important}
+  input,textarea{font-size:16px}
+}
+
+/* ── REGAL TOP SECTION ── */
+#hero.regal{align-items:stretch;height:100vh;height:100svh;min-height:0;display:flex;flex-direction:column;justify-content:space-between;padding:calc(64px + 7vh) 4.5vw 5vh;background:var(--black)}
+.rg-photo{position:absolute;top:0;right:0;bottom:0;width:60%;overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34%);mask-image:linear-gradient(to right,transparent 0,#000 34%)}
+.regal .hero-bg-img{inset:0;opacity:.8;background-position:50% 22%;filter:grayscale(1) sepia(.18) contrast(1.05);transform-origin:50% 25%}
+.rg-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,13,.96) 0,rgba(11,11,13,.75) 16%,transparent 42%)}
+.rg-name{position:relative;font-family:'Inter',sans-serif;font-weight:600;font-size:min(10.5vw,25vh);line-height:.9;letter-spacing:-.045em;margin-left:-.05em;text-transform:uppercase;color:#EFE8DA}
+.rg-foot{position:relative;display:flex;justify-content:space-between;align-items:center;gap:2rem;border-top:1px solid rgba(176,141,87,.55);padding-top:1.75rem}
+.rg-line{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,1.9vw,1.7rem);line-height:1.35;color:var(--cream)}
+.rg-btn{flex:none;font-size:.72rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:.95rem 1.9rem;transition:background .25s,color .25s}
+.rg-btn:hover,.rg-btn:focus-visible{background:var(--gold);color:var(--black)}
+@media(max-width:700px){
+  #hero.regal{justify-content:flex-end;gap:1.75rem;padding:64px 1.5rem 2.5rem}
+  .rg-photo{width:100%;bottom:22%;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 45%);mask-image:linear-gradient(to top,transparent 0,#000 45%)}
+  .regal .hero-bg-img{background-position:35% 50%}
+  .rg-name{font-size:21vw}
+  .rg-foot{flex-direction:column;align-items:flex-start;gap:1.4rem}
+}
+
+/* ── THE NAMES ── */
+#names-outer{height:360vh}
+#names{position:sticky;top:0;z-index:1;height:100vh;height:100svh;overflow:hidden;background:#060607}
+.nm-glow{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 60% 55% at 50% 52%,rgba(176,141,87,.17),transparent 70%)}
+.nm-label{position:absolute;left:0;right:0;top:calc(64px + 9vh);text-align:center;opacity:0;font-family:'Playfair Display',serif;font-size:clamp(1.1rem,1.7vw,1.5rem);color:var(--gold-light)}
+.nm-stage{position:absolute;inset:64px 4vw 0}
+.nm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.24em;text-align:center;opacity:0;will-change:opacity,transform;font-family:'Inter',sans-serif;font-weight:600;font-size:10.5vw;line-height:.92;letter-spacing:-.045em;text-transform:uppercase;color:#EFE8DA}
+.nm:first-child,.nm-xl{font-size:min(19vw,44vh)}
+.nm.nm-end{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.2;letter-spacing:-.01em;text-transform:none}
+@media(max-width:700px){.nm{flex-direction:column;gap:0;font-size:17vw}.nm:first-child,.nm-xl{font-size:23vw}}
+
+/* ── FILM LOOK: one warm black-and-white grade, light, dust and grain ── */
+.scroll-zoom-section{background:#050506}
+.scroll-zoom-img,.repair-video{filter:grayscale(1) sepia(.34) contrast(1.14) brightness(var(--lift,.92))!important;translate:calc(var(--mx,0)*-16px) calc(var(--my,0)*-10px)}
+.repair-video{inset:-3%;width:106%;height:106%}
+#among-friends .scroll-zoom-img:not(.scroll-zoom-img-2){inset:-3%!important;--lift:1.35;background-position:50% 78%}
+@media(max-width:900px){#among-friends .scroll-zoom-img:not(.scroll-zoom-img-2){background-position:34% 50%}}
+#moonshine .scroll-zoom-img:not(.scroll-zoom-img-2){--lift:.56}
+#repairVideo{--lift:.66}
+#repairPhoto{--lift:1.15}
+#solo .scroll-zoom-img{--lift:.68}
+.rg-top{position:relative;z-index:3}
+.rg-roles{display:flex;flex-wrap:wrap;gap:.35rem 0;margin-top:1.5rem;font-family:'Inter',sans-serif;font-size:clamp(1rem,1.5vw,1.3rem);font-weight:500;color:#EFE8DA}
+.rg-roles span+span::before{content:'·';margin:0 .7em;color:var(--gold-light)}
+@media(max-width:700px){.rg-roles{font-size:.95rem;margin-top:1rem}.rg-roles span+span::before{margin:0 .45em}}
+#solo .scroll-zoom-img-2{--lift:1.9;background-position:50% 22%;transform-origin:50% 0}
+@media(max-width:900px){#solo .scroll-zoom-img-2{background-position:34% 50%}}
+#moonshine .scroll-zoom-img-2{--lift:1.6;inset:64px 0 auto 42%;aspect-ratio:1228/690;transform-origin:100% 0;-webkit-mask-image:linear-gradient(to right,transparent,#000 26%),linear-gradient(to top,transparent,#000 35%);mask-image:linear-gradient(to right,transparent,#000 26%),linear-gradient(to top,transparent,#000 35%);-webkit-mask-composite:source-in;mask-composite:intersect}
+@media(max-width:700px){#moonshine .szc-tag{display:none}#moonshine .scroll-zoom-img-2{inset:64px 0 auto 0;transform-origin:100% 0;-webkit-mask-image:linear-gradient(to top,transparent,#000 40%);mask-image:linear-gradient(to top,transparent,#000 40%)}}
+.sc-read{position:absolute;inset:0;z-index:2;opacity:0;background:linear-gradient(to top,rgba(5,5,6,.86) 0,rgba(5,5,6,.56) 50%,rgba(5,5,6,.12) 82%,transparent)}
+.sc-dust{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.sc-dark{position:absolute;inset:0;z-index:4;pointer-events:none}
+.sc-big{position:absolute;inset:64px 0 0;z-index:5;display:flex;align-items:center;justify-content:center;text-align:center;pointer-events:none;opacity:0;will-change:opacity,transform;font-family:'Inter',sans-serif;font-weight:600;font-size:min(13.5vw,27vh);line-height:.88;letter-spacing:-.045em;text-transform:uppercase;color:#EFE8DA;text-shadow:0 0 70px rgba(5,5,6,.55);translate:calc(var(--mx,0)*10px) calc(var(--my,0)*6px)}
+.grain{position:absolute;inset:-120px;z-index:6;pointer-events:none;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .95 0 0 0 0 .9 0 0 0 0 .8 0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .9s steps(1) infinite}
+@keyframes grain{0%{transform:none}17%{transform:translate(-60px,40px)}34%{transform:translate(50px,-70px)}51%{transform:translate(-90px,-30px)}68%{transform:translate(80px,60px)}85%{transform:translate(-20px,90px)}}
+.szc-tag{font-size:.8rem;letter-spacing:.5px;text-transform:none;font-weight:500;color:var(--gold-light);opacity:1}
+.szc-detail-label{font-size:.78rem;letter-spacing:.3px;text-transform:none;font-weight:500;color:var(--gold-light)}
+.szc-detail-val{font-size:.95rem;color:rgba(239,232,218,.88)}
+.szc-desc{font-size:1rem;line-height:1.7;color:rgba(239,232,218,.88)}
+.szc-title{color:#EFE8DA}
+.szc-cta{font-size:.78rem;letter-spacing:2px;color:var(--gold-light)}
+@media(prefers-reduced-motion:reduce){.grain{animation:none}}
+@media(max-width:700px){.sc-big{font-size:21vw}#moonshine .sc-big{font-size:14vw}#moonshine .sc-big span{left:-.025em}}@media(min-width:701px){#moonshine .sc-big{font-size:min(15vw,30vh)}}
+.sc-big span{position:relative}.sc-pre{position:absolute;left:0;right:0;bottom:100%;margin-bottom:.9rem;font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(1.1rem,1.95vw,1.8rem);line-height:1.2;letter-spacing:0;text-transform:none;color:var(--gold-light)}
+
+
+/* ── ABOUT ── */
+.ab-title{font-family:'Inter',sans-serif;font-size:1rem;font-weight:500;color:var(--gold-light);margin-bottom:1.5rem}
+.ab-lead{font-family:'Playfair Display',serif;font-size:clamp(1.65rem,3.3vw,3rem);line-height:1.28;color:#EFE8DA;max-width:24em;text-wrap:pretty}
+.ab-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:clamp(2.25rem,6vh,4rem);padding-top:1.75rem;border-top:1px solid rgba(176,141,87,.45)}
+.ab-facts h3{font-size:1rem;font-weight:600;color:#EFE8DA;margin-bottom:.5rem}
+.ab-facts p{font-size:1rem;line-height:1.65;color:rgba(239,232,218,.78)}
+@media(max-width:700px){.ab-facts{grid-template-columns:1fr;gap:1.75rem}}
+
+.szc-desc:has(+ .szc-cred){margin-bottom:1.1rem}
+.szc-cred strong{font-weight:600;color:var(--gold-light)}
+/* ── MUSIC ── */
+.tunes{position:relative;z-index:1;background:#0b0b0d;padding:5.5rem 0 3rem}
+.tunes-in{max-width:1200px;margin:0 auto;padding:0 4rem;display:grid;grid-template-columns:minmax(0,min(38vw,62vh)) minmax(0,1fr);gap:4.5rem;align-items:center}
+.tunes-in.wide{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:4rem}
+.tunes-art{display:block;width:100%;height:auto;filter:grayscale(1) sepia(.34) contrast(1.06) brightness(.9)}
+.tunes-h{font-family:'Inter',sans-serif;font-weight:600;font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.035em;color:#EFE8DA}
+.tunes-sub{margin:.8rem 0 1.4rem;font-size:1rem;color:rgba(239,232,218,.72)}
+.tks{list-style:none;border-top:1px solid rgba(176,141,87,.3)}
+.tk{border-bottom:1px solid rgba(176,141,87,.3)}
+.tk-btn{width:100%;display:flex;align-items:center;gap:1rem;padding:clamp(.6rem,1.45vh,.95rem) .25rem;background:none;border:0;color:#EFE8DA;font:400 1.05rem 'Inter',sans-serif;text-align:left;transition:color .2s}
+.tk-btn:hover,.tk-btn.on{color:var(--gold-light)}
+.tk-btn:focus-visible,.mp button:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+.tk-ic{flex:none;width:14px;height:16px;background:var(--gold-light);clip-path:polygon(0 0,100% 50%,0 100%)}
+.playing-now .tk-ic{clip-path:polygon(0 0,34% 0,34% 100%,66% 100%,66% 0,100% 0,100% 100%,0 100%,0 100%,34% 100%,34% 0,0 0);background:linear-gradient(90deg,var(--gold-light) 34%,transparent 34% 66%,var(--gold-light) 66%);clip-path:none}
+.tk-n{width:1ch;color:rgba(239,232,218,.6);font-variant-numeric:tabular-nums}
+.tk-t{flex:1}.tk-d{font-size:.92rem;color:rgba(239,232,218,.6);font-variant-numeric:tabular-nums}
+.mp{position:fixed;left:50%;bottom:1.25rem;z-index:190;display:flex;align-items:center;gap:1rem;width:min(560px,calc(100vw - 2rem));padding:.75rem 1.1rem;background:rgba(17,16,15,.97);border:1px solid rgba(176,141,87,.5);transform:translate(-50%,160%);visibility:hidden;transition:transform .35s,visibility .35s}
+.mp.show{transform:translate(-50%,0);visibility:visible}
+.mp button{background:none;border:0;color:var(--gold-light);font:500 .92rem 'Inter',sans-serif;padding:.4rem .2rem;min-width:3.2rem}
+.mp-t{flex:none;max-width:38%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.92rem;color:#EFE8DA}
+.mp input{flex:1;min-width:0;padding:0;border:0;background:none;accent-color:#c9a97a;cursor:pointer}
+.lineup dt{font-weight:600;color:#EFE8DA}
+.lineup dd{color:rgba(239,232,218,.72)}
+.lineup{font-size:.875rem;line-height:1.4}
+.lineup.rows{margin-top:1.75rem;display:grid;gap:.55rem}
+.lineup.rows div{display:grid;grid-template-columns:8.2em 1fr;gap:1rem}
+.lineup.cols{display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:0 0 1.4rem}
+.tunes-sub:has(+ .lineup){margin-bottom:1.1rem}
+/* MoonShine logo */
+.ms-name{display:block;width:min(460px,88vw);height:auto;margin-left:-4px;filter:grayscale(1) contrast(1.12)}@media(min-width:701px) and (max-height:760px){#moonshine .szc-left{max-width:640px}#moonshine .szc-title{margin-bottom:.7rem}#moonshine .szc-tag{margin-bottom:.5rem}#moonshine .szc-desc{margin-bottom:.8rem;line-height:1.6}#moonshine .szc{padding-bottom:2.25rem}}
+#moonshine .szc-rule{display:none}
+#moonshine .szc-desc{max-width:560px}
+#moonshine .szc-title{margin-bottom:.9rem}
+.szc-site{margin-left:1.75rem;letter-spacing:.3px;text-transform:none;font-size:.95rem;font-weight:500;white-space:nowrap}
+.tunes-sub a{color:var(--gold-light);border-bottom:1px solid rgba(176,141,87,.5)}
+.tunes-sub a:hover{color:#EFE8DA}
+@media(max-width:700px){.szc-site{display:table;margin:1rem 0 0}}
+/* Band photo and album cover keep their real colors */
+.tunes-art.true{filter:none}
+/* Among Friends uses Jon's own artwork and lettering */
+.sc-logo{display:block;width:min(66vh,78vw);height:auto;filter:drop-shadow(0 0 50px rgba(5,5,6,.7))}
+.af-name{display:block;width:min(300px,62vw);height:auto;max-height:34vh;object-fit:contain;object-position:left}
+.af-album{display:block;width:min(360px,74vw);height:auto}
+@media(max-width:900px){.tunes-in,.tunes-in.wide{grid-template-columns:1fr;gap:2rem}.tunes-in:not(.wide) .tunes-art{max-width:300px}}
+@media(max-width:600px){.tunes-in{padding:0 1.5rem}}
+
+/* ── TABS ── */
+nav{gap:1.5rem}
+.nav-tabs{display:flex;gap:clamp(1.5rem,2.75vw,3rem)}
+.nav-tabs a{position:relative;padding:.5rem 0;font-family:'Playfair Display',serif;font-style:normal;font-size:1rem;font-weight:700;letter-spacing:.015em;color:rgba(239,232,218,.8);white-space:nowrap;transition:color .2s}
+.nav-tabs a:hover,.nav-tabs a[aria-current]{color:#EFE8DA}
+.nav-tabs a[aria-current]::after{content:'';position:absolute;left:0;right:0;bottom:.15rem;height:2px;background:var(--gold)}
+.nav-tabs a:focus-visible,.nav-menu:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.nav-logo{white-space:nowrap}
+.nav-menu{display:none;background:none;border:0;color:#EFE8DA;font:500 .95rem 'Inter',sans-serif;padding:.6rem 0}
+@media(max-width:1180px){
+  .nav-menu{display:block}
+  .nav-tabs{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:.5rem 1.5rem 1.25rem;background:#0b0b0d;border-bottom:1px solid rgba(176,141,87,.35);max-height:calc(100vh - 64px);overflow:auto;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+  .nav-tabs.open{visibility:visible;opacity:1}
+  .nav-tabs a{padding:.75rem 0;font-size:1.35rem;border-bottom:1px solid rgba(176,141,87,.15)}
+  .nav-tabs a[aria-current]{color:var(--gold-light)}
+  .nav-tabs a[aria-current]::after{display:none}
+}
+@media(max-width:400px){.nav-logo{letter-spacing:2px}}
+/* ── SOCIAL LOGOS ── */
+.soc{display:inline-flex;align-items:center;gap:.6rem;color:var(--gold-light);transition:color .2s}
+.soc svg{width:24px;height:24px;fill:currentColor;flex:none}
+.soc:hover{color:#EFE8DA}
+.soc:focus-visible{outline:2px solid var(--gold-light);outline-offset:5px}
+.socs{display:flex;flex-wrap:wrap;gap:.25rem;margin:1.5rem 0 0 -10px}
+.socs .soc{padding:10px}
+.lu-row .socs{margin:0 0 0 -10px}
+.lu-row .lineup.rows{margin:0;gap:.3rem}
+#among-friends-music .af-album{width:min(230px,60vw);margin:1.1rem 0 1.1rem -7px}
+@media(min-width:901px) and (max-height:820px){#among-friends-music .tk-btn{padding-top:.5rem;padding-bottom:.5rem}}
+.lu-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.9rem 1.25rem;margin-bottom:1.4rem}
+.lineup.cols{margin:0;gap:.75rem 1.5rem}
+
+.info-val a.soc{border:0;padding:0;color:#EFE8DA}
+.info-val a.soc svg{fill:var(--gold-light);width:26px;height:26px}
+.band-socs{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:.9rem;font-size:.875rem;color:#EFE8DA}
+.band-socs .socs{margin:0;gap:0}
+.band-socs .soc{padding:7px}
+.band-socs .soc svg{width:22px;height:22px}
+@media(max-width:900px){.band-socs{column-gap:.5rem}.band-socs .soc{padding:10px 8px}}
+.footer-links{align-items:center}
+.footer-copy{font-size:.75rem;color:rgba(239,232,218,.55)}
+.ph-credit{display:block;margin-top:.2rem}
+.ph-credit a{text-decoration:underline;text-underline-offset:2px}
+#pain .ab-lead{font-variant-numeric:lining-nums;max-width:none;font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.35}
+.ab-lead span{display:block}.ab-lead b{font-weight:inherit;white-space:nowrap}
+/* No stray single words at the end of a paragraph */
+.ab-lead span,.ab-facts p,.szc-desc,.tunes-sub,.rg-line,.szc-detail-val{text-wrap:balance}
+.ab-facts .ab-flow{text-wrap:wrap}
+/* Phones: About Me holds in place before Contact arrives */
+@media(max-width:900px){
+  .short-stick>#pain{position:sticky!important;top:var(--stick,0px)!important;min-height:100vh;min-height:100svh}
+  #pain-outer::after{display:block;height:35vh}
+}
+/* Phones: the contact details hold in place and the message form slides up over them */
+#contactWrite{display:none}
+@media(max-width:700px){
+  #contact-outer::after{display:block;height:30vh}
+  .short-stick>#contact{position:sticky!important;top:var(--stick,0px)!important;min-height:100vh;min-height:100svh;align-items:flex-start;padding-bottom:2rem}
+  #contactWrite{display:flex;flex-direction:column;position:sticky;top:var(--stick,0px);z-index:2;min-height:100vh;min-height:100svh;margin-top:20vh;padding:5.75rem 1.5rem 2rem;background:#0b0b0d;border-top:1px solid rgba(176,141,87,.45);box-shadow:0 -30px 60px rgba(0,0,0,.6)}
+  #contactWrite .form-col{gap:1.1rem}
+  .cw-title{margin-bottom:1.5rem;font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:400;line-height:1.2;color:#EFE8DA}
+}
+.szc-cred span{display:block;text-wrap:balance}.szc-cred span+span{margin-top:.35rem;text-wrap:wrap}.keep{font-weight:inherit}@media(min-width:701px){.keep{white-space:nowrap}}
+@media(max-width:700px){#moonshine .ms-name{width:min(300px,64vw)}#moonshine .szc-title{margin-bottom:.6rem}#moonshine .szc-desc{font-size:.94rem;line-height:1.55;text-wrap:pretty}#moonshine .szc{padding-bottom:2rem}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Person","name":"Dylan Howell","jobTitle":"Guitarist and Luthier","description":"Professional guitarist, luthier, and performer based in Newport Beach, CA.","email":"dylanmichael22@gmail.com","sameAs":["https://instagram.com/dylanguitars"],"address":{"@type":"PostalAddress","addressLocality":"Newport Beach","addressRegion":"CA","addressCountry":"US"}},
+    {"@type":"MusicGroup","name":"MoonShine","url":"https://www.moonshinetunes.com/","genre":"Rockabilly","description":"High-energy rockabilly band for weddings and events in Orange County, CA."},
+    {"@type":"MusicGroup","name":"Among Friends","genre":"Pop Punk","description":"Pop punk trio for private events and shows in Orange County, CA."}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- CANVAS BACKGROUND ART -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- NAV -->
+<nav aria-label="Main">
+  <div class="nav-logo">Dylan Howell</div>
+  <div class="nav-tabs" id="navTabs">
+    <a href="#hero">Home</a>
+    <a href="#repair">Repair</a>
+    <a href="#moonshine">MoonShine</a>
+    <a href="#among-friends">Among Friends</a>
+    <a href="#solo">Solo Guitar</a>
+    <a href="#names">Artists</a>
+    <a href="#pain">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <a href="#contact" class="nav-book">Book</a>
+    <button class="nav-menu" id="navMenu" type="button" aria-expanded="false" aria-controls="navTabs">Menu</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="sticky-scroll-outer" id="hero-outer">
+<section id="hero" class="regal" style="position:sticky;top:0">
+  <div class="rg-photo"><div class="hero-bg-img"></div></div>
+  <div class="rg-shade"></div>
+  <div class="rg-top"><h1 class="rg-name">Dylan<br>Howell</h1>
+  <p class="rg-roles"><span>Luthier</span><span>Live Musician</span><span>Solo Guitarist</span></p></div>
+  <div class="rg-foot">
+    <p class="rg-line">Guitars built, repaired, and played in Orange County, CA.</p>
+    <a href="#contact" class="rg-btn">Book a repair →</a>
+  </div>
+</section>
+</div>
+
+
+<!-- GUITAR REPAIR -->
+<div id="repair-outer" style="position:relative;height:340vh">
+  <div class="scroll-zoom-section" id="repair" style="position:sticky;top:0">
+    <video id="repairVideo" class="repair-video" muted playsinline preload="auto" style="will-change:transform,opacity;transform-origin:center center">
+      <source src="irie.mp4" type="video/mp4">
+    </video>
+    <div id="repairPhoto" class="repair-video" style="opacity:0;will-change:transform,opacity;background:url('repair-guitar.jpg') 50% 50%/cover"></div>
+    <div class="scroll-zoom-overlay"></div>
+    <div class="szc">
+      <div class="szc-left">
+        <span class="szc-tag">Guitar Work</span>
+        <div class="szc-title">Guitar Repair<br>&amp; Setup</div>
+        <div class="szc-rule"></div>
+        <p class="szc-desc">Setups, fretwork, electronics, troubleshooting, consulting, and appraisals. 8 years at the Fender Custom Shop in Corona, CA, gave me a deep respect for what makes an instrument feel right and how to get it there. All makes and models welcome.</p>
+        <a href="#contact" class="szc-cta">Book a repair →</a>
+      </div>
+      <div class="szc-right">
+        <div class="szc-detail">
+          <span class="szc-detail-label">Services</span>
+          <span class="szc-detail-val">Setups · Fretwork · Electronics · Troubleshooting · Consulting · Appraisals</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Experience</span>
+          <span class="szc-detail-val">8 yrs Fender Custom Shop · Master Builder Apprentice</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Instruments</span>
+          <span class="szc-detail-val">All Makes &amp; Models · Electrics, Acoustics, Basses</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Area</span>
+          <span class="szc-detail-val">Orange County, CA · Southern CA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MOONSHINE SECTION -->
+<div class="sticky-scroll-outer" id="moonshine-outer">
+  <div class="scroll-zoom-section" id="moonshine" style="position:sticky;top:0">
+    <div class="scroll-zoom-img" style="background-image:url('https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1920&q=85')"></div>
+    <div class="scroll-zoom-img scroll-zoom-img-2" style="background-image:url('moonshine-marine-room.jpg')"></div>
+    <div class="scroll-zoom-overlay"></div>
+    <div class="szc">
+      <div class="szc-left">
+        <span class="szc-tag">Live Band</span>
+        <div class="szc-title"><img class="ms-name" src="moonshine-logo.png" width="1196" height="514" alt="MoonShine"></div>
+        <div class="szc-rule"></div>
+        <p class="szc-desc">MoonShine is a 5-piece band I started with my sister, Celena Marie, in Laguna Beach, CA, in 2012. We mix rockabilly and blues with surf guitar and western twang. We play our own songs, plus covers of the artists who shaped our sound.</p>
+        <p class="szc-desc szc-cred"><span><strong>We’ve opened for Stray Cats twice:</strong> at the Pacific Amphitheatre in 2024, and at the Luther Burbank Center for the Arts in 2026.</span> <span>We’ve also opened for The English Beat, and for Lee Rocker <b class="keep">of Stray Cats at The Coach House.</b></span></p>
+        <a href="#contact" class="szc-cta">Book MoonShine →</a>
+        <a href="https://www.moonshinetunes.com/" target="_blank" rel="noopener" class="szc-cta szc-site">Visit MoonShineTunes.com</a>
+      </div>
+      <div class="szc-right">
+        <div class="szc-detail">
+          <span class="szc-detail-label">Genre</span>
+          <span class="szc-detail-val">Rockabilly · Vintage Rock ’n’ Roll · Surf Twang</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Available For</span>
+          <span class="szc-detail-val">Weddings · Private Events · Corporate</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Set Length</span>
+          <span class="szc-detail-val">2–4 Hour Sets · Covers &amp; Originals</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Area</span>
+          <span class="szc-detail-val">Orange County, CA · Southern CA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MUSIC: MoonShine -->
+<div class="sticky-scroll-outer short-stick" id="moonshine-music-outer">
+<section id="moonshine-music" class="tunes" style="position:sticky;top:0">
+  <div class="tunes-in wide">
+    <img class="tunes-art true" src="moonshine-band.jpg" width="1077" height="731" alt="The 5 members of MoonShine around a vintage blue car" loading="lazy">
+    <div>
+      <h2 class="tunes-h">Hear MoonShine</h2>
+      <p class="tunes-sub">2 of our songs. Find more at <a href="https://www.moonshinetunes.com/" target="_blank" rel="noopener">MoonShineTunes.com</a>.</p>
+      <ul class="tks">
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/moonshine-day-dreamin.m4a" data-title="Day Dreamin’" data-band="MoonShine" aria-label="Play Day Dreamin’"><span class="tk-ic" aria-hidden="true"></span><span class="tk-t">Day Dreamin’</span><span class="tk-d">2:40</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/moonshine-jealous-blues.m4a" data-title="Jealous Blues" data-band="MoonShine" aria-label="Play Jealous Blues"><span class="tk-ic" aria-hidden="true"></span><span class="tk-t">Jealous Blues</span><span class="tk-d">3:27</span></button></li>
+      </ul>
+      <dl class="lineup rows" aria-label="Band members">
+        <div><dt>Celena Marie</dt><dd>Lead Vocals</dd></div>
+        <div><dt>Dylan Howell</dt><dd>Guitar</dd></div>
+        <div><dt>Justin Rocker</dt><dd>Upright Bass</dd></div>
+        <div><dt>Nick Crays</dt><dd>Drums</dd></div>
+        <div><dt>Travis Muniz</dt><dd>Harmonica, Percussion, and Lap Steel</dd></div>
+      </dl>
+      <div class="socs"><a class="soc" href="https://www.instagram.com/moonshinetunes/" target="_blank" rel="noopener" aria-label="MoonShine on Instagram" title="MoonShine on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.facebook.com/MoonShineTunes/" target="_blank" rel="noopener" aria-label="MoonShine on Facebook" title="MoonShine on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a class="soc" href="https://www.youtube.com/moonshinetunes" target="_blank" rel="noopener" aria-label="MoonShine on YouTube" title="MoonShine on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://open.spotify.com/artist/3BeSiBtGHRF9Q9hCovnymu" target="_blank" rel="noopener" aria-label="MoonShine on Spotify" title="MoonShine on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a><a class="soc" href="https://music.apple.com/us/artist/moonshine/1699131186" target="_blank" rel="noopener" aria-label="MoonShine on Apple Music" title="MoonShine on Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></a><a class="soc" href="https://soundcloud.com/moonshinetunes" target="_blank" rel="noopener" aria-label="MoonShine on SoundCloud" title="MoonShine on SoundCloud"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.999 14.165c-.052 1.796-1.612 3.169-3.4 3.169h-8.18a.68.68 0 0 1-.675-.683V7.862a.747.747 0 0 1 .452-.724s.75-.513 2.333-.513a5.364 5.364 0 0 1 2.763.755 5.433 5.433 0 0 1 2.57 3.54c.282-.08.574-.121.868-.12.884 0 1.73.358 2.347.992s.948 1.49.922 2.373ZM10.721 8.421c.247 2.98.427 5.697 0 8.672a.264.264 0 0 1-.53 0c-.395-2.946-.22-5.718 0-8.672a.264.264 0 0 1 .53 0ZM9.072 9.448c.285 2.659.37 4.986-.006 7.655a.277.277 0 0 1-.55 0c-.331-2.63-.256-5.02 0-7.655a.277.277 0 0 1 .556 0Zm-1.663-.257c.27 2.726.39 5.171 0 7.904a.266.266 0 0 1-.532 0c-.38-2.69-.257-5.21 0-7.904a.266.266 0 0 1 .532 0Zm-1.647.77a26.108 26.108 0 0 1-.008 7.147.272.272 0 0 1-.542 0 27.955 27.955 0 0 1 0-7.147.275.275 0 0 1 .55 0Zm-1.67 1.769c.421 1.865.228 3.5-.029 5.388a.257.257 0 0 1-.514 0c-.21-1.858-.398-3.549 0-5.389a.272.272 0 0 1 .543 0Zm-1.655-.273c.388 1.897.26 3.508-.01 5.412-.026.28-.514.283-.54 0-.244-1.878-.347-3.54-.01-5.412a.283.283 0 0 1 .56 0Zm-1.668.911c.4 1.268.257 2.292-.026 3.572a.257.257 0 0 1-.514 0c-.241-1.262-.354-2.312-.023-3.572a.283.283 0 0 1 .563 0Z"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- AMONG FRIENDS SECTION -->
+<div class="sticky-scroll-outer" id="among-friends-outer">
+  <div class="scroll-zoom-section" id="among-friends" style="position:sticky;top:0">
+    <div class="scroll-zoom-img" style="background-image:url('among-friends-gig.jpg');inset:0;filter:grayscale(1) contrast(1.1) brightness(1.25)"></div>
+    <div class="scroll-zoom-img scroll-zoom-img-2" style="background-image:url('https://images.unsplash.com/photo-1718946918946-f4fa72f6abec?auto=format&fit=crop&w=1920&q=85')"></div>
+    <canvas class="af-particles" id="afParticles"></canvas>
+    <div class="scroll-zoom-overlay"></div>
+    <div class="szc">
+      <div class="szc-left">
+        <span class="szc-tag">Live Band</span>
+        <div class="szc-title"><img class="af-name" src="among-friends-lettering.png" width="1093" height="781" alt="Among Friends"></div>
+        <div class="szc-rule"></div>
+        <p class="szc-desc">A tight pop-punk trio with big hooks and real stage energy. Among Friends started as a project between people who genuinely love the music, and that comes through every time we play. Available for private events and shows across Orange County and Southern CA.</p>
+        <a href="#contact" class="szc-cta">Book Among Friends →</a>
+      </div>
+      <div class="szc-right">
+        <div class="szc-detail">
+          <span class="szc-detail-label">Genre</span>
+          <span class="szc-detail-val">Pop Punk · Modern Alternative</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Available For</span>
+          <span class="szc-detail-val">Private Events · Shows · Festivals</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Format</span>
+          <span class="szc-detail-val">3-Piece · Full Backline Available</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Area</span>
+          <span class="szc-detail-val">Orange County, CA · Southern CA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MUSIC: Among Friends -->
+<div class="sticky-scroll-outer short-stick" id="among-friends-music-outer">
+<section id="among-friends-music" class="tunes" style="position:sticky;top:0">
+  <div class="tunes-in ">
+    <img class="tunes-art true" src="short-stories-cover.jpg" width="1000" height="1000" alt="Short Stories album cover by Among Friends" loading="lazy">
+    <div>
+      <h2 class="tunes-h">Hear Among Friends</h2>
+      <img class="af-album" src="short-stories-lettering.png" width="994" height="237" alt="Short Stories">
+      <div class="lu-row"><dl class="lineup rows" aria-label="Band members">
+        <div><dt>Dylan Howell</dt><dd>Vocals and Guitar</dd></div>
+        <div><dt>Jon Mann</dt><dd>Bass</dd></div>
+        <div><dt>Elliott Glass</dt><dd>Drums</dd></div>
+      </dl><div class="socs"><a class="soc" href="https://www.instagram.com/amongfriends_band/" target="_blank" rel="noopener" aria-label="Among Friends on Instagram" title="Among Friends on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.youtube.com/@amongfriendsband" target="_blank" rel="noopener" aria-label="Among Friends on YouTube" title="Among Friends on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://open.spotify.com/album/3Y3BLGj75YKycxCGiXix50" target="_blank" rel="noopener" aria-label="Short Stories on Spotify" title="Short Stories on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a><a class="soc" href="https://music.apple.com/us/album/short-stories/6815032609" target="_blank" rel="noopener" aria-label="Short Stories on Apple Music" title="Short Stories on Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></a></div></div>
+      <ol class="tks">
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-1-shoot-on-spite.m4a" data-title="Shoot on Spite" data-band="Among Friends" aria-label="Play Shoot on Spite"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">1</span><span class="tk-t">Shoot on Spite</span><span class="tk-d">2:20</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-2-casket.m4a" data-title="Casket" data-band="Among Friends" aria-label="Play Casket"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">2</span><span class="tk-t">Casket</span><span class="tk-d">3:25</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-3-stress-cadet.m4a" data-title="Stress Cadet" data-band="Among Friends" aria-label="Play Stress Cadet"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">3</span><span class="tk-t">Stress Cadet</span><span class="tk-d">3:31</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-4-mediocre-time.m4a" data-title="Mediocre Time" data-band="Among Friends" aria-label="Play Mediocre Time"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">4</span><span class="tk-t">Mediocre Time</span><span class="tk-d">3:01</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-5-speak-of-the-devil.m4a" data-title="Speak of the Devil" data-band="Among Friends" aria-label="Play Speak of the Devil"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">5</span><span class="tk-t">Speak of the Devil</span><span class="tk-d">3:47</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-6-love-gone-wrong.m4a" data-title="Love Gone Wrong" data-band="Among Friends" aria-label="Play Love Gone Wrong"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">6</span><span class="tk-t">Love Gone Wrong</span><span class="tk-d">1:33</span></button></li>
+        <li class="tk"><button class="tk-btn" type="button" data-src="music/among-friends-7-cheers-to-me.m4a" data-title="Cheers to Me" data-band="Among Friends" aria-label="Play Cheers to Me"><span class="tk-ic" aria-hidden="true"></span><span class="tk-n">7</span><span class="tk-t">Cheers to Me</span><span class="tk-d">3:23</span></button></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- SOLO GUITAR -->
+<div class="sticky-scroll-outer" id="solo-outer">
+  <div class="scroll-zoom-section" id="solo" style="position:sticky;top:0">
+    <div class="scroll-zoom-img" style="background-image:url('solo-guitar-pick.jpg')"></div>
+    <div class="scroll-zoom-img scroll-zoom-img-2" style="background-image:url('solo-guitar-stage.jpg')"></div>
+    <div class="scroll-zoom-overlay"></div>
+    <div class="szc">
+      <div class="szc-left">
+        <span class="szc-tag">For Events</span>
+        <div class="szc-title">Solo Guitar</div>
+        <div class="szc-rule"></div>
+        <p class="szc-desc">Just me and a guitar for cocktail hours, corporate events, restaurants, and intimate gatherings. I play all genres, and requests are always welcome.</p>
+        <a href="#contact" class="szc-cta">Book solo guitar →</a>
+      </div>
+      <div class="szc-right">
+        <div class="szc-detail">
+          <span class="szc-detail-label">Available For</span>
+          <span class="szc-detail-val">Cocktail Hours · Corporate · Restaurants</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Style</span>
+          <span class="szc-detail-val">All Genres · Requests Welcome</span>
+        </div>
+        <div class="szc-detail">
+          <span class="szc-detail-label">Area</span>
+          <span class="szc-detail-val">Orange County, CA · Southern CA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BIO -->
+<!-- THE NAMES -->
+<div class="sticky-scroll-outer" id="names-outer">
+<section id="names" aria-label="Custom work for">
+  <div class="nm-glow"></div>
+  <p class="nm-label">Custom Work For</p>
+  <div class="nm-stage">
+    <h2 class="nm">Prince</h2>
+    <h2 class="nm"><span>Lenny</span> <span>Kravitz</span></h2>
+    <h2 class="nm nm-xl">H.E.R.</h2>
+    <h2 class="nm"><span>Jason</span> <span>Momoa</span></h2>
+    <h2 class="nm"><span>Marc</span> <span>Anthony</span></h2>
+  </div>
+</section>
+</div>
+
+<div class="sticky-scroll-outer short-stick" id="pain-outer">
+<section id="pain" style="position:sticky;top:0">
+  <div class="pain-inner ab">
+    <h2 class="ab-title">About Me</h2>
+    <p class="ab-lead"><span>I’ve worked on guitars for 14 years: 8 with the Fender Custom Shop,</span> <span>and 6 years prior at <b>Laguna Guitar Shoppe.</b></span></p>
+    <div class="ab-facts">
+      <div><h3>At the Bench</h3><p>I’m a Master Builder Apprentice at Fender in Corona, CA. Before that, I worked alongside Kirk Sand in Laguna Beach, CA.</p></div>
+      <div><h3>In the Bands</h3><p class="ab-flow">I started MoonShine with my sister, Celena Marie, in 2012. I’ve been singing and playing guitar in Among Friends since 2023.</p></div>
+      <div><h3>On Stage</h3><p>I’ve shared the stage with Stray Cats, The English Beat, and Missing Persons. I also play solo guitar for events.</p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- CONTACT / CTA -->
+<div class="sticky-scroll-outer short-stick" id="contact-outer">
+<section id="contact" style="position:sticky;top:0">
+  <div class="contact-inner">
+    <h2 class="contact-hl">Let’s talk about<br><em>your guitar or event.</em></h2>
+    <div class="contact-sub">Fixed quote &nbsp;·&nbsp; No surprises &nbsp;·&nbsp; 2–4 hr sets &nbsp;·&nbsp; Orange County, CA · Southern CA</div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-block">
+          <div class="info-label">Based In</div>
+          <div class="info-val">Newport Beach, CA<br>Orange County, CA · Willing to Travel</div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">Email</div>
+          <div class="info-val"><a href="mailto:dylanmichael22@gmail.com">dylanmichael22@gmail.com</a></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">Instagram</div>
+          <div class="info-val"><a class="soc" href="https://www.instagram.com/dylanguitars/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>@dylanguitars</span></a></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">The Bands</div>
+          <div class="band-socs"><span>MoonShine</span><div class="socs"><a class="soc" href="https://www.instagram.com/moonshinetunes/" target="_blank" rel="noopener" aria-label="MoonShine on Instagram" title="MoonShine on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.youtube.com/moonshinetunes" target="_blank" rel="noopener" aria-label="MoonShine on YouTube" title="MoonShine on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://open.spotify.com/artist/3BeSiBtGHRF9Q9hCovnymu" target="_blank" rel="noopener" aria-label="MoonShine on Spotify" title="MoonShine on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a><a class="soc" href="https://music.apple.com/us/artist/moonshine/1699131186" target="_blank" rel="noopener" aria-label="MoonShine on Apple Music" title="MoonShine on Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></a></div><span>Among Friends</span><div class="socs"><a class="soc" href="https://www.instagram.com/amongfriends_band/" target="_blank" rel="noopener" aria-label="Among Friends on Instagram" title="Among Friends on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.youtube.com/@amongfriendsband" target="_blank" rel="noopener" aria-label="Among Friends on YouTube" title="Among Friends on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://open.spotify.com/album/3Y3BLGj75YKycxCGiXix50" target="_blank" rel="noopener" aria-label="Short Stories on Spotify" title="Short Stories on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a><a class="soc" href="https://music.apple.com/us/album/short-stories/6815032609" target="_blank" rel="noopener" aria-label="Short Stories on Apple Music" title="Short Stories on Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></a></div></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">Available For</div>
+          <div class="avail-list">
+            <div class="avail-item">Guitar Repair — Setups &amp; Custom Builds</div>
+            <div class="avail-item">MoonShine — Weddings &amp; Private Events</div>
+            <div class="avail-item">Among Friends — Shows &amp; Private Events</div>
+            <div class="avail-item">Solo Guitar — All Genres, Any Occasion</div>
+          </div>
+        </div>
+      </div>
+      <form class="form-col" id="contactForm">
+        <input type="hidden" name="_subject" value="New website inquiry"/>
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"/>
+        <div class="form-group">
+          <label for="fname">Your Name</label>
+          <input type="text" id="fname" name="name" required placeholder="John Smith"/>
+        </div>
+        <div class="form-group">
+          <label for="fevent">Event or Inquiry</label>
+          <input type="text" id="fevent" name="event" required placeholder="Guitar repair, setup, wedding, live show…"/>
+        </div>
+        <div class="form-group">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" name="email" required placeholder="john@email.com"/>
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" name="message" placeholder="For repairs: what guitar is it, and what’s going on with it? For events: date, venue, vibe, and guest count."></textarea>
+        </div>
+        <button class="submit-btn" type="submit">Send Message →</button>
+        <div class="success-msg" id="successMsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+<div id="contactWrite"><h2 class="cw-title">Send a Message</h2></div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Dylan Howell</div>
+    <div class="footer-links">
+      <a class="footer-link" href="mailto:dylanmichael22@gmail.com">Email</a>
+      <a class="soc" href="https://www.instagram.com/dylanguitars/" target="_blank" rel="noopener" aria-label="Dylan Howell on Instagram" title="Dylan Howell on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a class="footer-link" href="#contact">Book</a>
+    </div>
+    <div class="footer-copy">Newport Beach, CA · © 2026</div>
+  </div>
+</footer>
+
+<script>
+/* ── CANVAS BACKGROUND ANIMATION ──
+   Slow-drifting radial glow orbs + flowing sine-wave strings.
+*/
+(function(){
+  const cv = document.getElementById('bgCanvas');
+  const cx = cv.getContext('2d');
+  let W, H, t = 0;
+
+  const ORBS = [
+    {xf:.15, yf:.7,  r:520, vx:.18,  vy:-.08, col:[176,141,87],  a:.14},
+    {xf:.8,  yf:.2,  r:440, vx:-.14, vy:.10,  col:[91,114,128],  a:.11},
+    {xf:.5,  yf:.5,  r:600, vx:.08,  vy:.06,  col:[176,141,87],  a:.09},
+    {xf:.9,  yf:.8,  r:380, vx:-.10, vy:-.12, col:[91,114,128],  a:.10},
+    {xf:.1,  yf:.15, r:460, vx:.12,  vy:.09,  col:[160,120,60],  a:.12},
+    {xf:.6,  yf:.95, r:500, vx:-.07, vy:-.06, col:[80,100,120],  a:.08},
+  ];
+
+  const STRINGS = [
+    {yf:.18, freq:.0014, amp:38, sp:.28, a:.038},
+    {yf:.32, freq:.0019, amp:28, sp:.42, a:.028},
+    {yf:.47, freq:.0016, amp:45, sp:.22, a:.045},
+    {yf:.61, freq:.0011, amp:32, sp:.35, a:.03},
+    {yf:.75, freq:.0021, amp:22, sp:.5,  a:.022},
+    {yf:.88, freq:.0013, amp:36, sp:.3,  a:.025},
+  ];
+
+  let orbs = [];
+
+  function resize(){
+    W = cv.width  = window.innerWidth;
+    H = cv.height = window.innerHeight;
+    orbs = ORBS.map(o => ({...o, x:o.xf*W, y:o.yf*H}));
+  }
+
+  function drawOrbs(){
+    orbs.forEach(o => {
+      const g = cx.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r);
+      const [r,g2,b] = o.col;
+      g.addColorStop(0,  `rgba(${r},${g2},${b},${o.a})`);
+      g.addColorStop(.5, `rgba(${r},${g2},${b},${o.a*.35})`);
+      g.addColorStop(1,  `rgba(${r},${g2},${b},0)`);
+      cx.fillStyle=g;cx.beginPath();cx.arc(o.x,o.y,o.r,0,Math.PI*2);cx.fill();
+      o.x+=o.vx; o.y+=o.vy;
+      const pad=o.r*.5;
+      if(o.x>W+pad)o.x=-pad; if(o.x<-pad)o.x=W+pad;
+      if(o.y>H+pad)o.y=-pad; if(o.y<-pad)o.y=H+pad;
+    });
+  }
+
+  function drawStrings(){
+    STRINGS.forEach((s,i)=>{
+      cx.beginPath();cx.strokeStyle=`rgba(176,141,87,${s.a})`;cx.lineWidth=.9;
+      const baseY=H*s.yf;
+      for(let x=0;x<=W;x+=4){
+        const y=baseY+Math.sin(x*s.freq+t*s.sp)*s.amp+Math.sin(x*s.freq*2.1+t*s.sp*1.5+i*.9)*s.amp*.35+Math.sin(x*s.freq*.6+t*s.sp*.6-i*.4)*s.amp*.2;
+        x===0?cx.moveTo(x,y):cx.lineTo(x,y);
+      }
+      cx.stroke();
+    });
+  }
+
+  function tick(){
+    cx.clearRect(0,0,W,H);drawOrbs();drawStrings();t+=.009;requestAnimationFrame(tick);
+  }
+
+  resize();
+  window.addEventListener('resize',resize,{passive:true});
+  tick();
+})();
+
+/* Hero zoom on scroll */
+(function(){
+  const outer = document.getElementById('hero-outer');
+  const img = document.querySelector('.hero-bg-img');
+  if(!outer || !img) return;
+  function update(){
+    const rect = outer.getBoundingClientRect();
+    const scrollable = outer.offsetHeight - window.innerHeight;
+    const p = Math.max(0, Math.min(1, -rect.top / scrollable));
+    img.style.transform = 'scale(' + (1 + p * 0.1) + ')';
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  update();
+})();
+
+/* ── SCROLL ZOOM + DISSOLVE ── */
+(function(){
+  const sections = document.querySelectorAll('.scroll-zoom-section');
+
+  function getProgress(sec){
+    const outer = sec.parentElement;
+    if(outer && outer.classList.contains('sticky-scroll-outer')){
+      const rect = outer.getBoundingClientRect();
+      const scrollable = outer.offsetHeight - window.innerHeight;
+      return Math.max(0, Math.min(1, -rect.top / scrollable));
+    }
+    const vh = window.innerHeight;
+    const rect = sec.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (vh - rect.top) / (vh + rect.height)));
+  }
+
+  function update(){
+    sections.forEach(sec => {
+      const p = getProgress(sec);
+      const img1 = sec.querySelector('.scroll-zoom-img:not(.scroll-zoom-img-2)');
+      const img2 = sec.querySelector('.scroll-zoom-img-2');
+
+      if(img1){
+        img1.style.transform = 'scale(' + (1 + p * 0.5) + ')';
+        const o1 = p < 0.45 ? 1 : p > 0.65 ? 0 : 1 - (p - 0.45) / 0.2;
+        img1.style.opacity = o1;
+      }
+
+      if(img2){
+        const o2 = p < 0.5 ? 0 : p > 0.7 ? 1 : (p - 0.5) / 0.2;
+        img2.style.opacity = o2;
+        img2.style.transform = 'scale(' + (1.25 - p * 0.12) + ')';
+      }
+    });
+  }
+
+  window.addEventListener('scroll', update, {passive:true});
+  update();
+})();
+
+/* Repair — video zooms, then crossfades into the guitar photo */
+(function(){
+  const irie = document.getElementById('repairVideo');
+  const photo = document.getElementById('repairPhoto');
+  const outer = document.getElementById('repair-outer');
+  if(!irie || !photo || !outer) return;
+
+  function scrub(){
+    const rect = outer.getBoundingClientRect();
+    const scrollable = outer.offsetHeight - window.innerHeight;
+    const p = Math.max(0, Math.min(1, -rect.top / scrollable));
+
+    // irie: plays p=0→0.5, zooms, fades out p=0.4→0.6
+    const irieP = Math.min(1, p / 0.5);
+    if(irie.readyState >= 2) irie.currentTime = irieP * irie.duration;
+    const irieO = p < 0.4 ? 1 : p > 0.6 ? 0 : 1 - (p - 0.4) / 0.2;
+    irie.style.opacity = irieO;
+    irie.style.transform = 'scale(' + (1 + p * 0.35) + ')';
+
+    // photo: fades in p=0.4→0.6, slow zoom
+    photo.style.opacity = p < 0.4 ? 0 : p > 0.6 ? 1 : (p - 0.4) / 0.2;
+    photo.style.transform = 'scale(' + (1 + Math.max(0, p - 0.4) * 0.2) + ')';
+  }
+
+  irie.addEventListener('loadedmetadata', scrub);
+  window.addEventListener('scroll', scrub, {passive:true});
+  scrub();
+})();
+
+/* Among Friends — scroll particles */
+(function(){
+  const canvas = document.getElementById('afParticles');
+  const section = document.getElementById('among-friends');
+  if(!canvas || !section) return;
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [], scrollV = 0, lastScroll = 0, raf;
+
+  function resize(){
+    W = canvas.width = section.offsetWidth;
+    H = canvas.height = section.offsetHeight;
+  }
+
+  function spawn(){
+    for(let i = 0; i < 80; i++){
+      particles.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: Math.random() * 2 + .5,
+        vx: (Math.random() - .5) * .4,
+        vy: (Math.random() - .5) * .4,
+        a: Math.random() * .35 + .05,
+        col: Math.random() > .5 ? '255,255,255' : '176,141,87'
+      });
+    }
+  }
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    const boost = Math.min(Math.abs(scrollV) * 0.4, 3);
+    particles.forEach(p => {
+      p.x += p.vx + (p.vx > 0 ? boost : -boost) * .3;
+      p.y += p.vy - scrollV * .015;
+      if(p.x < 0) p.x = W;
+      if(p.x > W) p.x = 0;
+      if(p.y < 0) p.y = H;
+      if(p.y > H) p.y = 0;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+      ctx.fillStyle = `rgba(${p.col},${p.a + boost*.05})`;
+      ctx.fill();
+    });
+    raf = requestAnimationFrame(draw);
+  }
+
+  function onScroll(){
+    scrollV = window.scrollY - lastScroll;
+    lastScroll = window.scrollY;
+  }
+
+  function isVisible(){
+    const rect = section.getBoundingClientRect();
+    return rect.bottom > 0 && rect.top < window.innerHeight;
+  }
+
+  function tick(){
+    if(isVisible()){
+      if(!raf){ draw(); }
+    } else {
+      if(raf){ cancelAnimationFrame(raf); raf = null; }
+    }
+  }
+
+  resize();
+  spawn();
+  window.addEventListener('resize', ()=>{ resize(); particles=[]; spawn(); });
+  window.addEventListener('scroll', onScroll, {passive:true});
+  setInterval(tick, 500);
+  tick();
+})();
+
+/* ── FILM SCENES: light opens on the photo, the title lands, then the details arrive ── */
+(function(){
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ramp = (p, a, b) => { const x = Math.max(0, Math.min(1, (p - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const make = (tag, cls, parent) => { const e = document.createElement(tag); e.className = cls; e.setAttribute('aria-hidden', 'true'); parent.appendChild(e); return e; };
+  // id, big title, where the light starts (across, down)
+  const SCENES = [['repair', 'Guitar<br>Repair', 62, 45], ["moonshine", "<small class=\"sc-pre\">Live Entertainment With</small>MoonShine", 36, 38], ['among-friends', '<img class="sc-logo" src="among-friends-logo.png" alt="">', 60, 40], ['solo', 'Solo<br>Guitar', 55, 50]].map(([id, title, lx, ly]) => {
+    const sec = document.getElementById(id), o = {sec, outer:sec.parentElement, lx, ly, info:sec.querySelector('.szc')};
+    o.read = make('div', 'sc-read', sec); o.dark = make('div', 'sc-dark', sec); o.big = make('div', 'sc-big', sec); o.big.innerHTML = '<span>' + title + '</span>';
+    if(id !== 'among-friends' && !calm) o.dust = make('canvas', 'sc-dust', sec);
+    make('div', 'grain', sec);
+    return o;
+  });
+  const hero = document.getElementById('hero'), heroDark = make('div', 'sc-dark', hero);
+  heroDark.style.background = '#050506'; make('div', 'grain', hero); make('div', 'grain', document.getElementById('names'));
+  const progress = o => Math.max(0, Math.min(1, -o.getBoundingClientRect().top / (o.offsetHeight - innerHeight)));
+
+  // screens scrolled since a scene locked in place: -1 = just peeking in at the bottom, 0 = locked
+  const arrive = o => -o.getBoundingClientRect().top / innerHeight;
+  // how far a scene has slid away: 0 = still filling the screen, 1 = gone
+  const leave = o => 1 - o.getBoundingClientRect().bottom / innerHeight;
+
+  function update(){
+    heroDark.style.opacity = calm ? 0 : ramp(leave(hero.parentElement), .1, 1) * .8;
+    SCENES.forEach(o => {
+      const p = progress(o.outer);
+      if(calm){ o.read.style.opacity = 1; return; }
+      const u = arrive(o.outer), light = ramp(u, -.8, .3), R = light * 150, dim = ramp(leave(o.outer), .1, 1) * .8;
+      o.dark.style.background = light > .995 ? `rgba(5,5,6,${dim})` : `radial-gradient(circle at ${o.lx}% ${o.ly}%, rgba(5,5,6,${1 - Math.min(1, light * 5)}) 0, rgba(5,5,6,${1 - Math.min(1, light * 2.5)}) ${R * .35}%, #050506 ${R + 4}%)`;
+      o.big.style.opacity = Math.min(ramp(u, -.3, .15), 1 - ramp(p, .27, .36));
+      o.big.style.transform = `translateY(${(.16 - p) * 34}vh) scale(${.94 + p * .4})`;
+      const info = ramp(p, .33, .42);
+      o.info.style.opacity = o.read.style.opacity = info;
+      o.info.style.transform = `translateY(${(1 - ramp(p, .36, .5)) * 46}px)`;
+      o.info.style.pointerEvents = info > .4 ? '' : 'none';
+    });
+  }
+  addEventListener('scroll', update, {passive:true}); addEventListener('resize', update, {passive:true}); update();
+  if(calm) return;
+
+  /* Photos and titles lean slightly with the mouse, at different depths */
+  let tx = 0, ty = 0, mx = 0, my = 0;
+  if(matchMedia('(pointer: fine)').matches) addEventListener('pointermove', e => { tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; }, {passive:true});
+
+  /* Dust in the light */
+  const motes = Array.from({length:55}, () => ({x:Math.random(), y:Math.random(), z:.3 + Math.random() * .7, s:Math.random() * 6.3}));
+  (function tick(now){
+    requestAnimationFrame(tick);
+    mx += (tx - mx) * .05; my += (ty - my) * .05;
+    SCENES.forEach(o => {
+      const b = o.sec.getBoundingClientRect(); if(b.bottom < 0 || b.top > innerHeight) return;
+      o.sec.style.setProperty('--mx', mx.toFixed(3)); o.sec.style.setProperty('--my', my.toFixed(3));
+      if(!o.dust) return;
+      const c = o.dust, W = o.sec.clientWidth, H = o.sec.clientHeight; if(c.width !== W || c.height !== H){ c.width = W; c.height = H; }
+      const g = c.getContext('2d'); g.clearRect(0, 0, W, H);
+      motes.forEach(m => {
+        const t = now / 1000, x = ((m.x + t * .006 * m.z + Math.sin(t * .3 + m.s) * .012) % 1) * W + mx * 30 * m.z, y = (((m.y - t * .009 * m.z) % 1 + 1) % 1) * H;
+        g.globalAlpha = (.18 + .32 * Math.sin(t * .8 + m.s) ** 2) * m.z; g.fillStyle = '#f0d9b0'; g.beginPath(); g.arc(x, y, m.z * 1.9, 0, 6.3); g.fill();
+      });
+    });
+  })(0);
+})();
+
+/* The names: each one fades in, holds, then gives way to the next */
+(function(){
+  const outer = document.getElementById('names-outer');
+  const names = [...outer.querySelectorAll('.nm')];
+  const label = outer.querySelector('.nm-label'), glow = outer.querySelector('.nm-glow');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = v => Math.max(0, Math.min(1, v));
+  function update(){
+    const p = Math.min(1, -outer.getBoundingClientRect().top / (outer.offsetHeight - window.innerHeight));
+    const t = p * names.length + .55;
+    names.forEach((n, i) => {
+      const x = t - i, last = i === names.length - 1;
+      n.style.opacity = Math.min(clamp((x + .1) / .25), last ? 1 : clamp((1.1 - x) / .25));
+      if(!calm) n.style.transform = 'scale(' + (.96 + clamp(x) * .08) + ')';
+    });
+    label.style.opacity = clamp((t + .1) / .25);
+    glow.style.opacity = clamp(t / .5);
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update, {passive:true});
+  update();
+})();
+
+/* On phones the message form moves to its own screen after the contact details */
+(function(){
+  const form = document.getElementById('contactForm'), home = form.parentElement, own = document.getElementById('contactWrite'), phone = matchMedia('(max-width:700px)');
+  const place = () => (phone.matches ? own : home).appendChild(form);
+  phone.addEventListener('change', place); place();
+})();
+
+/* Info sections taller than the window scroll to their end before sticking, so nothing is cut off */
+(function(){
+  const secs = document.querySelectorAll('.short-stick > section, #contactWrite');
+  const fit = () => secs.forEach(s => { const t = Math.min(0, window.innerHeight - s.offsetHeight) + 'px'; s.style.top = t; s.style.setProperty('--stick', t); });
+  window.addEventListener('resize', fit, {passive:true});
+  if('ResizeObserver' in window){ const ro = new ResizeObserver(fit); secs.forEach(s => ro.observe(s)); }
+  fit();
+})();
+
+/* ── MUSIC: nothing plays until someone presses play ── */
+(function(){
+  const btns = [...document.querySelectorAll('.tk-btn')], au = new Audio(); au.preload = 'none';
+  const bar = document.createElement('div'); bar.className = 'mp'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Music player');
+  bar.innerHTML = '<button type="button" class="mp-p">Pause</button><span class="mp-t"></span><input type="range" min="0" max="1000" value="0" aria-label="Song position"><button type="button" class="mp-x">Close</button>';
+  document.body.appendChild(bar);
+  const [pp, title, seek, x] = bar.children; let cur = null, drag = false;
+  const paint = () => {
+    const on = !au.paused;
+    btns.forEach(b => { b.classList.toggle('on', b === cur); b.classList.toggle('playing-now', b === cur && on); b.setAttribute('aria-label', (b === cur && on ? 'Pause ' : 'Play ') + b.dataset.title); });
+    pp.textContent = on ? 'Pause' : 'Play';
+  };
+  const start = () => { const p = au.play(); if(p) p.catch(err => { if(err.name !== 'AbortError'){ title.textContent = 'This song could not load'; paint(); } }); };
+  function play(b){
+    if(b === cur){ au.paused ? start() : au.pause(); return; }
+    cur = b; au.src = b.dataset.src; seek.value = 0; title.textContent = b.dataset.title; title.title = b.dataset.title + ' by ' + b.dataset.band; bar.classList.add('show'); start();
+  }
+  btns.forEach(b => b.addEventListener('click', () => play(b)));
+  pp.addEventListener('click', () => cur && play(cur));
+  x.addEventListener('click', () => { au.pause(); cur = null; bar.classList.remove('show'); paint(); });
+  seek.addEventListener('input', () => { drag = true; });
+  seek.addEventListener('change', () => { if(au.duration) au.currentTime = seek.value / 1000 * au.duration; drag = false; });
+  au.addEventListener('timeupdate', () => { if(!drag && au.duration) seek.value = au.currentTime / au.duration * 1000; });
+  ['play', 'pause'].forEach(e => au.addEventListener(e, paint));
+  au.addEventListener('ended', () => { const n = btns[btns.indexOf(cur) + 1]; if(n && n.dataset.band === cur.dataset.band) play(n); else paint(); });
+})();
+
+/* Contact form — FormSubmit delivers messages to this inbox */
+const FORM_URL = 'https://formsubmit.co/ajax/dylanmichael22@gmail.com';
+document.getElementById('contactForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const form = this, msg = document.getElementById('successMsg'), btn = form.querySelector('button');
+  btn.disabled = true;
+  let ok = false;
+  try {
+    const res = await fetch(FORM_URL, {
+      method:'POST', body:new FormData(form), headers:{Accept:'application/json'}
+    });
+    const data = await res.json();
+    ok = res.ok && String(data.success) === 'true';
+  } catch(err) {}
+  btn.disabled = false;
+  if(ok) form.reset();
+  msg.textContent = ok
+    ? 'Message received. Dylan will be in touch within 24 hours.'
+    : "Sorry, that didn't send. Please email dylanmichael22@gmail.com instead.";
+  msg.style.display = 'block';
+});
+
+/* Tabs: underline the section on screen, and open or close the menu on small screens */
+(function(){
+  const tabs = document.getElementById('navTabs'), btn = document.getElementById('navMenu');
+  const items = [...tabs.querySelectorAll('a')].map(a => ({a, el:document.querySelector(a.getAttribute('href'))}));
+  const open = on => { tabs.classList.toggle('open', on); btn.setAttribute('aria-expanded', on); btn.textContent = on ? 'Close' : 'Menu'; };
+  btn.addEventListener('click', () => open(!tabs.classList.contains('open')));
+  tabs.addEventListener('click', e => { if(e.target.closest('a')) open(false); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') open(false); });
+  document.addEventListener('click', e => { if(!e.target.closest('nav')) open(false); });
+  function mark(){
+    let now = items[0];
+    items.forEach(i => { if((i.el.closest('.sticky-scroll-outer,#repair-outer') || i.el).getBoundingClientRect().top < innerHeight * .45) now = i; });
+    items.forEach(i => i === now ? i.a.setAttribute('aria-current', 'true') : i.a.removeAttribute('aria-current'));
+  }
+  addEventListener('scroll', mark, {passive:true}); addEventListener('resize', mark, {passive:true}); mark();
+})();
+
+/* Smooth nav offset for anchor links */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const target=document.querySelector(this.getAttribute('href'));
+    if(target){
+      e.preventDefault();
+      const box=target.closest('.sticky-scroll-outer,#repair-outer');
+      const top=(box||target).getBoundingClientRect().top+window.scrollY-(box?0:64);
+      window.scrollTo({top,behavior:'smooth'});
+    }
+  });
+});
+</script>
+</body>
+</html>
